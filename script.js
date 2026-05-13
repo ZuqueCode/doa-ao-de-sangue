@@ -39,3 +39,5 @@ if(nome.split(" ").length < 2 ) return alert("Nome Inválido tem que ter nome e 
         alert("E você podera receber Sangue do tipos: A-, O-");
         break;
     
+
+        
