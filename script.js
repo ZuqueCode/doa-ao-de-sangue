@@ -17,5 +17,25 @@ form.addEventListener('submit', function(e){
 
 
 
+if(nome.split(" ").length < 2 ) return alert("Nome Inválido tem que ter nome e sobrenome");
+    if(!email.includes('@')) return alert("Email Inválido");
+    if(idade < 16) return alert("Deve ser maior de 16 anos!");
+    if(peso <= 50) return alert("O peso minímo é de 50kg");
+    if(telefone.length < 9) return alert("Telefone Inválido");
+    if (cidade == "") return alert("Deve colocar obrigátorio a cidade!");
+    if(estado =="") return alert("Deve colocar o obrigátoriamente o Estado!");
+    
+    switch (tipoSangue){
+        
+        case "A+" :
+        
+        alert("Você poderá doar sangue para os tipos: A+ e AB+"); 
+        alert("E você podera receber Sangue do tipos: A+, A-, O+, O-");
+        break;
 
+        case "A-" :
+        
+        alert("Você poderá doar sangue para os tipos: A+, A-, AB+, AB-"); 
+        alert("E você podera receber Sangue do tipos: A-, O-");
+        break;
     
