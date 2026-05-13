@@ -40,4 +40,61 @@ if(nome.split(" ").length < 2 ) return alert("Nome Inválido tem que ter nome e 
         break;
     
 
-        
+        break;
+
+        case "B+" :
+
+        alert("Você poderá doar sangue para os tipos: B+, AB+"); 
+        alert("E você podera receber Sangue do tipos: B+, B-, O+, O-");
+        break;
+
+        case "B-" :
+
+        alert("Você poderá doar sangue para os tipos: B+, B-, AB+, AB-"); 
+        alert("E você podera receber Sangue do tipos: B-, O-");
+        break;
+
+        case "AB+" :
+
+        alert("Você poderá doar sangue para os tipos: AB+"); 
+        alert("E você podera receber Sangue do tipos: A+, A-, B+, B-, AB+, AB-, O+, O-");
+
+        break;
+
+        case "AB-" :
+
+        alert("Você poderá doar sangue para os tipos: AB+, AB-"); 
+        alert("E você podera receber Sangue do tipos: A-, B-, AB-, O-");
+        break;
+
+        case "O+" :
+
+        alert("Você poderá doar sangue para os tipos: A+, B+, AB+, O+"); 
+        alert("E você podera receber Sangue do tipos: O+, O-");
+        break;
+
+
+        case "O-" :
+
+        alert("Você poderá doar sangue para os tipos: A+, A-, B+, B-, AB+, AB-, O+, O-"); 
+        alert("E você podera receber Sangue do tipos: O-");
+        break;
+
+        default:
+
+        alert("Tipo de Sangue Inválido");
+
+    }
+
+    
+
+
+
+document.getElementById("resultado").innerHTML = 
+    "Cadastro realizado com sucesso!<br>" +
+    "Nome: " + nome + "<br>" +
+    "Email: " + email + "<br>" +
+    "Tipo Sanguíneo: " + tipoSangue;
+
+
+})
